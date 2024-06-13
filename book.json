@@ -1,0 +1,6 @@
+{
+  "plugins": [
+    "intopic-toc",
+	"expandable-chapters"
+  ]
+}
