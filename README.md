@@ -32,3 +32,8 @@ OpenResty 最佳实践
 
 **作者极客时间专栏：[《OpenResty 从入门到实战》](http://gk.link/a/103tv)**
 ![](./images/OpenResty图谱-二维码.jpg)
+
+## Related tools
+
+**Lua source protection:** Bytecode alone does not hide strings. For protecting OpenResty Lua on disk, see [Lua Virtualizer](https://www.pelock.com/products/lua-virtualizer).
+
